@@ -1,0 +1,11 @@
+ cd ~/git
+
+ nano c_projects/add.c
+
+ write program
+
+ git add c_projects/addition.c
+
+ git commit -m "addition program"
+
+ git push
